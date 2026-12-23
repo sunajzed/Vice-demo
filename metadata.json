@@ -1,0 +1,6 @@
+{
+  "name": "Hello World",
+  "description": "Minimal headless storefront starter named Hello World displaying hello world.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
